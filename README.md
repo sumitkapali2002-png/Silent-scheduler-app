@@ -1,17 +1,24 @@
-# silent_scheduler_app
+# Silent Scheduler App
 
-A new Flutter project.
+## Overview
+Silent Scheduler is a Flutter-based mobile application designed to help users manage schedules, meetings, and reminders efficiently. The app provides notification alerts, world clock functionality, and multilingual support, making it useful for users across different regions and time zones.
 
-## Getting Started
+## Features
+- Schedule meetings and reminders
+- Notification alerts for upcoming events
+- World clock with multiple time zones
+- Multilingual interface
+- Simple and user-friendly UI
 
-This project is a starting point for a Flutter application.
+## Technologies Used
+- Flutter (Dart)
+- Android Studio
+- flutter_local_notifications package
 
-A few resources to get you started if this is your first Flutter project:
+## How to Run
+1. Clone the repository
+2. Run `flutter pub get`
+3. Run `flutter run`
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Author
+Sumit Kapali
